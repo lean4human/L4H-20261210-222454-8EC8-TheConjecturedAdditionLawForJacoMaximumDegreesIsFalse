@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-222454-8EC8-TheConjecturedAdditionLawForJacoMaximumDegreesIsFalse",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Here $J_n(1)$ is the finite linear Jaco graph on vertices $v_1,\\dots,v_n$: $a_i=\\#\\{j<i: R_j\\ge i\\}$, $R_i=2i-a_i$, and $v_i\\to v_j$ is an arc iff $i<j\\le R_i$. $\\Delta_n$ is the maximum degree of the underlying simple graph and $\\mathcal J_n$ the set of maximum-degree vertices. Kok et al. conjectured that for $n,m\\ge3$, $n\\ne m$: $\\Delta_{n+m}=\\Delta_n+\\Delta_m$ if $|\\mathcal J_n|=1$ or $|\\mathcal J_m|=1$, and $\\Delta_{n+m}=\\Delta_n+\\Delta_m+1$ otherwise. Both branches fail: for $(n,m)=(3,11)$ both $\\mathcal J_3=\\{v_2\\}$ and $\\mathcal J_{11}=\\{v_7\\}$ are singletons but $\\Delta_{14}=8\\ne 2+7$; for $(4,10)$ neither $\\mathcal J_4=\\{v_2,v_3\\}$ nor $\\mathcal J_{10}=\\{v_6,v_7\\}$ is a singleton but $\\Delta_{14}=8\\ne 2+6+1$. Hence the conjectured law does not hold for all such $n,m$.",
+          "title": "The conjectured addition law for Jaco maximum degrees is false",
+          "value": "Additivity of the maximum degree under adding orders would give a simple structural rule for Jaco graphs; the source labelled it 'Conjectured' and listed it as an open problem, so deciding it is natural.\n\nThe proof is a finite computation of the maximum degrees and maximum sets at orders 3, 4, 10, 11 and 14, giving explicit counterexamples to each branch. It shows that uniqueness of the maximum vertex is not the right criterion."
+        },
+        "zh": {
+          "statement": "这里 $J_n(1)$ 为有限线性 Jaco 图，顶点为 $v_1,\\dots,v_n$：$a_i=\\#\\{j<i: R_j\\ge i\\}$，$R_i=2i-a_i$，当且仅当 $i<j\\le R_i$ 时有弧 $v_i\\to v_j$。$\\Delta_n$ 为其底图（简单图）的最大度，$\\mathcal J_n$ 为最大度顶点集。Kok 等人猜想：对 $n,m\\ge3$、$n\\ne m$，若 $|\\mathcal J_n|=1$ 或 $|\\mathcal J_m|=1$，则 $\\Delta_{n+m}=\\Delta_n+\\Delta_m$；否则 $\\Delta_{n+m}=\\Delta_n+\\Delta_m+1$。两个分支均不成立：对 $(n,m)=(3,11)$，$\\mathcal J_3=\\{v_2\\}$ 与 $\\mathcal J_{11}=\\{v_7\\}$ 均为单点集，但 $\\Delta_{14}=8\\ne 2+7$；对 $(4,10)$，$\\mathcal J_4=\\{v_2,v_3\\}$ 与 $\\mathcal J_{10}=\\{v_6,v_7\\}$ 均非单点集，但 $\\Delta_{14}=8\\ne 2+6+1$。因此该猜想的加法律并非对所有此类 $n,m$ 成立。",
+          "title": "关于 Jaco 图最大度的加法律被证伪",
+          "value": "若最大度在阶数相加时可加，将给出 Jaco 图的一条简单结构规律；原文将其标为“猜想”并列为公开问题，故判定其真伪是自然的问题。\n\n证明是对阶 3、4、10、11、14 的最大度与最大度顶点集作有限计算，给出两个分支各自的具体反例，说明最大顶点的唯一性并非正确的判据。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 44–51, 135–142",
+        "path": "README.md",
+        "prior_credit": "Refuted by Haobo Ma and Wenlin Zhang. The conjecture is Theorem 2.10 (Conjectured) of Kok, Fisher, Wilkens, Mabula and Mukungunugwa (arXiv:1404.0484v1). The degree values rely on formulas of Patel (2026) and Raso–Kok (2026).",
+        "revision": "e2ffa57e837512449d16b577b2f89b9b0d406ec5",
+        "sha256": "abcd860f78de25bf03f7302f737bee7caf0363ceafb0e51de00ed5869817e206"
+      },
+      "state": "preparing",
+      "target_digest": "f5ac08b57070d8ddf7ca971ebc67dab9e9e609bfa9e721c1efe1127b96c3c5c5"
+    }
+  }
 }
